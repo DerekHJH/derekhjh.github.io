@@ -1,7 +1,9 @@
 \section{Research Statement}
 
-\ \ \ \ My research centers on \textbf{algorithm--infrastructure co-design} for LLMs and agents. I started with \textbf{Infra4AI}, first building inference infrastructure (e.g., EPIC, DeepServe, RedKnot, Hy4, MiMo-V2) and then agent harnesses and memory systems (e.g., PenguinHarness, Akashic). As AI grew more capable than I am at building infrastructure, I chose to build the AI that replaces me rather than compete with it. Therefore, I now focus on \textbf{AI4Infra}, specifically \textbf{RSI (recursive self-improvement) for agent harnesses}: training models to write and evolve their own harnesses (e.g., GDPevo, Awesome-RSI). Next, I may extend AI4Infra to inference and training infrastructure.
+My research focuses on \textbf{efficient inference for AI agents}. I optimize both factors in the total token bill for completing a task: \textbf{cost per token $\times$ total tokens used}.
 
-\begin{center}
-\includegraphics[width=0.9\textwidth]{figures/research-map.pdf}
-\end{center}
+\smallskip
+\textbf{Inference infrastructure reduces the cost per token.} Through tiered KV cache storage and position-independent reuse, request scheduling, and sparse attention optimizations, I increase throughput and reduce latency to make each token cheaper to process. Representative work includes \textbf{EPIC, RaaS, DeepServe, and RedKnot}.
+
+\smallskip
+\textbf{Agent infrastructure reduces the total tokens used.} I combine harness engineering with model training to constrain agents' action spaces, helping them complete tasks accurately with fewer unnecessary steps. For example, \textbf{WorkBuddy's Code Mode} combines multiple tool calls into programs and keeps intermediate results out of the model context. \textbf{Lil (Less is Less)} stops redundant generation early. \textbf{PenguinHarness} supports efficient agent execution, while \textbf{GDPevo} studies how agent self-evolution can automatically reduce token use.
