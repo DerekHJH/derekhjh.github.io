@@ -15,9 +15,8 @@ Hooray~ you caught me! I am Junhao Hu, a fifth-year Ph.D. student at [School of 
 
 My research focuses on **efficient inference for AI agents**. I optimize both factors in the total token bill for completing a task: **cost per token × total tokens used**.
 
-**Inference infrastructure reduces the cost per token.** Through tiered KV cache storage and position-independent reuse, request scheduling, and sparse attention optimizations, I increase throughput and reduce latency to make each token cheaper to process. Representative work includes **EPIC, RaaS, DeepServe, and RedKnot**.
-
-**Agent infrastructure reduces the total tokens used.** I combine harness engineering with model training to constrain agents' action spaces, helping them complete tasks accurately with fewer unnecessary steps. For example, **WorkBuddy's Code Mode** combines multiple tool calls into programs and keeps intermediate results out of the model context. **Lil (Less is Less)** stops redundant generation early. **PenguinHarness** supports efficient agent execution, while **GDPevo** studies how agent self-evolution can automatically reduce token use.
+- **Inference infrastructure reduces the cost per token.** Through tiered KV cache storage and position-independent reuse, request scheduling, and sparse attention optimizations, I increase throughput and reduce latency to make each token cheaper to process. Representative work includes **EPIC, RaaS, DeepServe, and RedKnot**.
+- **Agent infrastructure reduces the total tokens used.** I combine harness engineering with model training to constrain agents' action spaces, helping them complete tasks accurately with fewer unnecessary steps. For example, **WorkBuddy's Programmatic Tool Call (PTC)** combines multiple tool calls into programs and keeps intermediate results out of the model context. **Lil** stops redundant generation early. **PenguinHarness** supports efficient agent execution, while **GDPevo** studies how agent self-evolution can automatically reduce token use.
 
 For more information, please hang around this website or refer to my [CV](https://derekhjh.com/files/cv.pdf). Feel free to [reach out](mailto:junhaohu@stu.pku.edu.cn) for discussion or collaboration!
 
