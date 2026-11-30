@@ -9,6 +9,7 @@ redirect_from:
 
 Welcome to my internet dark history, collected over the years. Rereading any of it feels like a public execution, so enjoy it while it lasts: I might delete it all one day.
 
+1. 2026-11-27（活动日期） · [北京大学计算机学院第三届小米杯“学术十杰·学术新星”评选圆满落幕！](https://mp.weixin.qq.com/s/wMll9tV8WCWaiuy190Z65g) (Recipient of the Top Ten Academic Achievers Award), 北京大学计算机学院
 1. 2026-10-26 · [E起学术 \| “挑战杯”宣讲会回顾](https://mp.weixin.qq.com/s/33AvUDaSvFr31INVmfnGXA) (Recap of the Challenge Cup info session), PKU电子学人
 1. 2024-04-24 · [古今融合，守正创新——计算机学院联合新校区管理委员会办公室举办“中国元气·周家班”吹打乐专场音乐会](https://mp.weixin.qq.com/s/el5OR5tAQ-P5dCl4tnUU-w) (School of CS hosts a Zhou Family Band folk wind-and-percussion concert), 北京大学计算机学院
 1. 2024-04-13 · [计算职通车 \| 职业发展论坛-央国企专场活动回顾](https://mp.weixin.qq.com/s/_q9TEo6_ziWZK1StBb698w) (Career forum recap: state-owned enterprises session), 北京大学计算机学院
