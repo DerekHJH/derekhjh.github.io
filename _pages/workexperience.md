@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 * **Apr. 2026 - Present**: Research Assistant in Hunyuan, Tencent (Qingyun Project), with Xusheng Chen and Kechi Zhang.
-  * Lead the *Programmatic Tool Calling (PTC) for WorkBuddy* Project.
+  * **Lead the *Programmatic Tool Calling (PTC) for WorkBuddy* Project end to end: evaluation, harness, SFT, and RL.**
   * Lead the *Model-Arch and Infra Co-Design* Project, which leads to the final architecture design of Hy4.
 
 * **Aug. 2025 - Mar. 2026**: Research Assistant in Xiaomi top talent, with Fuli Luo and Hailin Zhang.
