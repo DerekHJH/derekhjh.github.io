@@ -113,6 +113,11 @@ In: arXiv preprint arXiv:2508.02520\
 \
 **Unpublished High-Impact Papers:**
 
+1. <span style="color:#25528f">[preprint]</span> **REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash** <span style="color:#25528f"></span>\
+Yang Liu, **Junhao Hu (Equal Contribution)**, Hongyan Chen, Huayi Jin, Canhui Chen, Guanjie Chen, Ruozhou He, Chenchen Hong, Tiancheng Hu, Nianqi Li, Anmin Liu, Yifei Liu, Yilong Luo, Mingxiao Ma, Bing Tian, Boyu Wang, Yuzheng Wang, Zhiyong Wang, Biao Zhang, Zhaokai Luo, Tao Xie\
+In: arXiv preprint arXiv:2612.46785\
+\[[paper](https://arxiv.org/abs/2612.46785)\] \[[code](https://github.com/rednote-machine-learning/RedKnot)\]
+
 1. <span style="color:#25528f">[preprint]</span> **GDPevo: Evaluating Agent Self-Evolution on Real Business Tasks** <span style="color:#25528f"></span>\
 Leijun Zhou, Zhihao Liu, Xiang Qu, Chenxu Liu, Yifei Liu, Yanke Yu, Jingzhe Xu, Xuejun Wu, Buyue Qian, Xi Chen, Yaowei Zheng, **Junhao Hu (Corresponding Author)**\
 In: arXiv preprint arXiv:2608.03764\
